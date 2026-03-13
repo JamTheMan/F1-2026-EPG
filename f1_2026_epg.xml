@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="ChatGPT">
+  <channel id="f1">
+    <display-name>Formula 1</display-name>
+  </channel>
+  <programme start="20260306013000 +0000" stop="20260306023000 +0000" channel="f1">
+    <title>F1: FP1 (Australian Grand Prix)</title>
+    <desc>Melbourne</desc>
+  </programme>
+  <programme start="20260306050000 +0000" stop="20260306060000 +0000" channel="f1">
+    <title>F1: FP2 (Australian Grand Prix)</title>
+    <desc>Melbourne</desc>
+  </programme>
+  <programme start="20260307013000 +0000" stop="20260307023000 +0000" channel="f1">
+    <title>F1: FP3 (Australian Grand Prix)</title>
+    <desc>Melbourne</desc>
+  </programme>
+  <programme start="20260307050000 +0000" stop="20260307060000 +0000" channel="f1">
+    <title>F1: Qualifying (Australian Grand Prix)</title>
+    <desc>Melbourne</desc>
+  </programme>
+  <programme start="20260308040000 +0000" stop="20260308060000 +0000" channel="f1">
+    <title>F1: Grand Prix (Australian Grand Prix)</title>
+    <desc>Melbourne</desc>
+  </programme>
+  <programme start="20260313033000 +0000" stop="20260313043000 +0000" channel="f1">
+    <title>F1: FP1 (Chinese Grand Prix)</title>
+    <desc>Shanghai</desc>
+  </programme>
+  <programme start="20260313073000 +0000" stop="20260313081500 +0000" channel="f1">
+    <title>F1: Sprint Qualifying (Chinese Grand Prix)</title>
+    <desc>Shanghai</desc>
+  </programme>
+  <programme start="20260314030000 +0000" stop="20260314033000 +0000" channel="f1">
+    <title>F1: Sprint (Chinese Grand Prix)</title>
+    <desc>Shanghai</desc>
+  </programme>
+  <programme start="20260314070000 +0000" stop="20260314080000 +0000" channel="f1">
+    <title>F1: Qualifying (Chinese Grand Prix)</title>
+    <desc>Shanghai</desc>
+  </programme>
+  <programme start="20260315070000 +0000" stop="20260315090000 +0000" channel="f1">
+    <title>F1: Grand Prix (Chinese Grand Prix)</title>
+    <desc>Shanghai</desc>
+  </programme>
+  <programme start="20260327023000 +0000" stop="20260327033000 +0000" channel="f1">
+    <title>F1: FP1 (Japanese Grand Prix)</title>
+    <desc>Suzuka</desc>
+  </programme>
+  <programme start="20260327060000 +0000" stop="20260327070000 +0000" channel="f1">
+    <title>F1: FP2 (Japanese Grand Prix)</title>
+    <desc>Suzuka</desc>
+  </programme>
+  <programme start="20260328023000 +0000" stop="20260328033000 +0000" channel="f1">
+    <title>F1: FP3 (Japanese Grand Prix)</title>
+    <desc>Suzuka</desc>
+  </programme>
+  <programme start="20260328060000 +0000" stop="20260328070000 +0000" channel="f1">
+    <title>F1: Qualifying (Japanese Grand Prix)</title>
+    <desc>Suzuka</desc>
+  </programme>
+  <programme start="20260329050000 +0000" stop="20260329070000 +0000" channel="f1">
+    <title>F1: Grand Prix (Japanese Grand Prix)</title>
+    <desc>Suzuka</desc>
+  </programme>
+  <programme start="20260410113000 +0000" stop="20260410123000 +0000" channel="f1">
+    <title>F1: FP1 (Bahrain Grand Prix)</title>
+    <desc>Sakhir</desc>
+  </programme>
+  <programme start="20260410150000 +0000" stop="20260410160000 +0000" channel="f1">
+    <title>F1: FP2 (Bahrain Grand Prix)</title>
+    <desc>Sakhir</desc>
+  </programme>
+  <programme start="20260411123000 +0000" stop="20260411133000 +0000" channel="f1">
+    <title>F1: FP3 (Bahrain Grand Prix)</title>
+    <desc>Sakhir</desc>
+  </programme>
+  <programme start="20260411160000 +0000" stop="20260411170000 +0000" channel="f1">
+    <title>F1: Qualifying (Bahrain Grand Prix)</title>
+    <desc>Sakhir</desc>
+  </programme>
+  <programme start="20260412150000 +0000" stop="20260412170000 +0000" channel="f1">
+    <title>F1: Grand Prix (Bahrain Grand Prix)</title>
+    <desc>Sakhir</desc>
+  </programme>
+  <programme start="20260417133000 +0000" stop="20260417143000 +0000" channel="f1">
+    <title>F1: FP1 (Saudi Arabian Grand Prix)</title>
+    <desc>Jeddah</desc>
+  </programme>
+  <programme start="20260417170000 +0000" stop="20260417180000 +0000" channel="f1">
+    <title>F1: FP2 (Saudi Arabian Grand Prix)</title>
+    <desc>Jeddah</desc>
+  </programme>
+  <programme start="20260418133000 +0000" stop="20260418143000 +0000" channel="f1">
+    <title>F1: FP3 (Saudi Arabian Grand Prix)</title>
+    <desc>Jeddah</desc>
+  </programme>
+  <programme start="20260418170000 +0000" stop="20260418180000 +0000" channel="f1">
+    <title>F1: Qualifying (Saudi Arabian Grand Prix)</title>
+    <desc>Jeddah</desc>
+  </programme>
+  <programme start="20260419170000 +0000" stop="20260419190000 +0000" channel="f1">
+    <title>F1: Grand Prix (Saudi Arabian Grand Prix)</title>
+    <desc>Jeddah</desc>
+  </programme>
+  <programme start="20260501163000 +0000" stop="20260501173000 +0000" channel="f1">
+    <title>F1: FP1 (Miami Grand Prix)</title>
+    <desc>Miami</desc>
+  </programme>
+  <programme start="20260501203000 +0000" stop="20260501211500 +0000" channel="f1">
+    <title>F1: Sprint Qualifying (Miami Grand Prix)</title>
+    <desc>Miami</desc>
+  </programme>
+  <programme start="20260502160000 +0000" stop="20260502163000 +0000" channel="f1">
+    <title>F1: Sprint (Miami Grand Prix)</title>
+    <desc>Miami</desc>
+  </programme>
+  <programme start="20260502200000 +0000" stop="20260502210000 +0000" channel="f1">
+    <title>F1: Qualifying (Miami Grand Prix)</title>
+    <desc>Miami</desc>
+  </programme>
+  <programme start="20260503200000 +0000" stop="20260503220000 +0000" channel="f1">
+    <title>F1: Grand Prix (Miami Grand Prix)</title>
+    <desc>Miami</desc>
+  </programme>
+  <programme start="20260522163000 +0000" stop="20260522173000 +0000" channel="f1">
+    <title>F1: FP1 (Canadian Grand Prix)</title>
+    <desc>Montreal</desc>
+  </programme>
+  <programme start="20260522203000 +0000" stop="20260522211500 +0000" channel="f1">
+    <title>F1: Sprint Qualifying (Canadian Grand Prix)</title>
+    <desc>Montreal</desc>
+  </programme>
+  <programme start="20260523160000 +0000" stop="20260523163000 +0000" channel="f1">
+    <title>F1: Sprint (Canadian Grand Prix)</title>
+    <desc>Montreal</desc>
+  </programme>
+  <programme start="20260523200000 +0000" stop="20260523210000 +0000" channel="f1">
+    <title>F1: Qualifying (Canadian Grand Prix)</title>
+    <desc>Montreal</desc>
+  </programme>
+  <programme start="20260524200000 +0000" stop="20260524220000 +0000" channel="f1">
+    <title>F1: Grand Prix (Canadian Grand Prix)</title>
+    <desc>Montreal</desc>
+  </programme>
+  <programme start="20260605113000 +0000" stop="20260605123000 +0000" channel="f1">
+    <title>F1: FP1 (Monaco Grand Prix)</title>
+    <desc>Monte Carlo</desc>
+  </programme>
+  <programme start="20260605150000 +0000" stop="20260605160000 +0000" channel="f1">
+    <title>F1: FP2 (Monaco Grand Prix)</title>
+    <desc>Monte Carlo</desc>
+  </programme>
+  <programme start="20260606103000 +0000" stop="20260606113000 +0000" channel="f1">
+    <title>F1: FP3 (Monaco Grand Prix)</title>
+    <desc>Monte Carlo</desc>
+  </programme>
+  <programme start="20260606140000 +0000" stop="20260606150000 +0000" channel="f1">
+    <title>F1: Qualifying (Monaco Grand Prix)</title>
+    <desc>Monte Carlo</desc>
+  </programme>
+  <programme start="20260607130000 +0000" stop="20260607150000 +0000" channel="f1">
+    <title>F1: Grand Prix (Monaco Grand Prix)</title>
+    <desc>Monte Carlo</desc>
+  </programme>
+  <programme start="20260612113000 +0000" stop="20260612123000 +0000" channel="f1">
+    <title>F1: FP1 (Barcelona-Catalunya)</title>
+    <desc>Barcelona</desc>
+  </programme>
+  <programme start="20260612150000 +0000" stop="20260612160000 +0000" channel="f1">
+    <title>F1: FP2 (Barcelona-Catalunya)</title>
+    <desc>Barcelona</desc>
+  </programme>
+  <programme start="20260613103000 +0000" stop="20260613113000 +0000" channel="f1">
+    <title>F1: FP3 (Barcelona-Catalunya)</title>
+    <desc>Barcelona</desc>
+  </programme>
+  <programme start="20260613140000 +0000" stop="20260613150000 +0000" channel="f1">
+    <title>F1: Qualifying (Barcelona-Catalunya)</title>
+    <desc>Barcelona</desc>
+  </programme>
+  <programme start="20260614130000 +0000" stop="20260614150000 +0000" channel="f1">
+    <title>F1: Grand Prix (Barcelona-Catalunya)</title>
+    <desc>Barcelona</desc>
+  </programme>
+  <programme start="20260626113000 +0000" stop="20260626123000 +0000" channel="f1">
+    <title>F1: FP1 (Austrian Grand Prix)</title>
+    <desc>Spielberg</desc>
+  </programme>
+  <programme start="20260626150000 +0000" stop="20260626160000 +0000" channel="f1">
+    <title>F1: FP2 (Austrian Grand Prix)</title>
+    <desc>Spielberg</desc>
+  </programme>
+  <programme start="20260627103000 +0000" stop="20260627113000 +0000" channel="f1">
+    <title>F1: FP3 (Austrian Grand Prix)</title>
+    <desc>Spielberg</desc>
+  </programme>
+  <programme start="20260627140000 +0000" stop="20260627150000 +0000" channel="f1">
+    <title>F1: Qualifying (Austrian Grand Prix)</title>
+    <desc>Spielberg</desc>
+  </programme>
+  <programme start="20260628130000 +0000" stop="20260628150000 +0000" channel="f1">
+    <title>F1: Grand Prix (Austrian Grand Prix)</title>
+    <desc>Spielberg</desc>
+  </programme>
+  <programme start="20260703113000 +0000" stop="20260703123000 +0000" channel="f1">
+    <title>F1: FP1 (British Grand Prix)</title>
+    <desc>Silverstone</desc>
+  </programme>
+  <programme start="20260703153000 +0000" stop="20260703161500 +0000" channel="f1">
+    <title>F1: Sprint Qualifying (British Grand Prix)</title>
+    <desc>Silverstone</desc>
+  </programme>
+  <programme start="20260704110000 +0000" stop="20260704113000 +0000" channel="f1">
+    <title>F1: Sprint (British Grand Prix)</title>
+    <desc>Silverstone</desc>
+  </programme>
+  <programme start="20260704150000 +0000" stop="20260704160000 +0000" channel="f1">
+    <title>F1: Qualifying (British Grand Prix)</title>
+    <desc>Silverstone</desc>
+  </programme>
+  <programme start="20260705140000 +0000" stop="20260705160000 +0000" channel="f1">
+    <title>F1: Grand Prix (British Grand Prix)</title>
+    <desc>Silverstone</desc>
+  </programme>
+  <programme start="20260717113000 +0000" stop="20260717123000 +0000" channel="f1">
+    <title>F1: FP1 (Belgian Grand Prix)</title>
+    <desc>Spa-Francorchamps</desc>
+  </programme>
+  <programme start="20260717150000 +0000" stop="20260717160000 +0000" channel="f1">
+    <title>F1: FP2 (Belgian Grand Prix)</title>
+    <desc>Spa-Francorchamps</desc>
+  </programme>
+  <programme start="20260718103000 +0000" stop="20260718113000 +0000" channel="f1">
+    <title>F1: FP3 (Belgian Grand Prix)</title>
+    <desc>Spa-Francorchamps</desc>
+  </programme>
+  <programme start="20260718140000 +0000" stop="20260718150000 +0000" channel="f1">
+    <title>F1: Qualifying (Belgian Grand Prix)</title>
+    <desc>Spa-Francorchamps</desc>
+  </programme>
+  <programme start="20260719130000 +0000" stop="20260719150000 +0000" channel="f1">
+    <title>F1: Grand Prix (Belgian Grand Prix)</title>
+    <desc>Spa-Francorchamps</desc>
+  </programme>
+  <programme start="20260724113000 +0000" stop="20260724123000 +0000" channel="f1">
+    <title>F1: FP1 (Hungarian Grand Prix)</title>
+    <desc>Budapest</desc>
+  </programme>
+  <programme start="20260724150000 +0000" stop="20260724160000 +0000" channel="f1">
+    <title>F1: FP2 (Hungarian Grand Prix)</title>
+    <desc>Budapest</desc>
+  </programme>
+  <programme start="20260725103000 +0000" stop="20260725113000 +0000" channel="f1">
+    <title>F1: FP3 (Hungarian Grand Prix)</title>
+    <desc>Budapest</desc>
+  </programme>
+  <programme start="20260725140000 +0000" stop="20260725150000 +0000" channel="f1">
+    <title>F1: Qualifying (Hungarian Grand Prix)</title>
+    <desc>Budapest</desc>
+  </programme>
+  <programme start="20260726130000 +0000" stop="20260726150000 +0000" channel="f1">
+    <title>F1: Grand Prix (Hungarian Grand Prix)</title>
+    <desc>Budapest</desc>
+  </programme>
+  <programme start="20260821103000 +0000" stop="20260821113000 +0000" channel="f1">
+    <title>F1: FP1 (Dutch Grand Prix)</title>
+    <desc>Zandvoort</desc>
+  </programme>
+  <programme start="20260821143000 +0000" stop="20260821151500 +0000" channel="f1">
+    <title>F1: Sprint Qualifying (Dutch Grand Prix)</title>
+    <desc>Zandvoort</desc>
+  </programme>
+  <programme start="20260822100000 +0000" stop="20260822103000 +0000" channel="f1">
+    <title>F1: Sprint (Dutch Grand Prix)</title>
+    <desc>Zandvoort</desc>
+  </programme>
+  <programme start="20260822140000 +0000" stop="20260822150000 +0000" channel="f1">
+    <title>F1: Qualifying (Dutch Grand Prix)</title>
+    <desc>Zandvoort</desc>
+  </programme>
+  <programme start="20260823130000 +0000" stop="20260823150000 +0000" channel="f1">
+    <title>F1: Grand Prix (Dutch Grand Prix)</title>
+    <desc>Zandvoort</desc>
+  </programme>
+  <programme start="20260904103000 +0000" stop="20260904113000 +0000" channel="f1">
+    <title>F1: FP1 (Italian Grand Prix)</title>
+    <desc>Monza</desc>
+  </programme>
+  <programme start="20260904140000 +0000" stop="20260904150000 +0000" channel="f1">
+    <title>F1: FP2 (Italian Grand Prix)</title>
+    <desc>Monza</desc>
+  </programme>
+  <programme start="20260905103000 +0000" stop="20260905113000 +0000" channel="f1">
+    <title>F1: FP3 (Italian Grand Prix)</title>
+    <desc>Monza</desc>
+  </programme>
+  <programme start="20260905140000 +0000" stop="20260905150000 +0000" channel="f1">
+    <title>F1: Qualifying (Italian Grand Prix)</title>
+    <desc>Monza</desc>
+  </programme>
+  <programme start="20260906130000 +0000" stop="20260906150000 +0000" channel="f1">
+    <title>F1: Grand Prix (Italian Grand Prix)</title>
+    <desc>Monza</desc>
+  </programme>
+  <programme start="20260911113000 +0000" stop="20260911123000 +0000" channel="f1">
+    <title>F1: FP1 (Spanish Grand Prix)</title>
+    <desc>Madrid</desc>
+  </programme>
+  <programme start="20260911150000 +0000" stop="20260911160000 +0000" channel="f1">
+    <title>F1: FP2 (Spanish Grand Prix)</title>
+    <desc>Madrid</desc>
+  </programme>
+  <programme start="20260912103000 +0000" stop="20260912113000 +0000" channel="f1">
+    <title>F1: FP3 (Spanish Grand Prix)</title>
+    <desc>Madrid</desc>
+  </programme>
+  <programme start="20260912140000 +0000" stop="20260912150000 +0000" channel="f1">
+    <title>F1: Qualifying (Spanish Grand Prix)</title>
+    <desc>Madrid</desc>
+  </programme>
+  <programme start="20260913130000 +0000" stop="20260913150000 +0000" channel="f1">
+    <title>F1: Grand Prix (Spanish Grand Prix)</title>
+    <desc>Madrid</desc>
+  </programme>
+  <programme start="20260924083000 +0000" stop="20260924093000 +0000" channel="f1">
+    <title>F1: FP1 (Azerbaijan Grand Prix)</title>
+    <desc>Baku</desc>
+  </programme>
+  <programme start="20260924120000 +0000" stop="20260924130000 +0000" channel="f1">
+    <title>F1: FP2 (Azerbaijan Grand Prix)</title>
+    <desc>Baku</desc>
+  </programme>
+  <programme start="20260925083000 +0000" stop="20260925093000 +0000" channel="f1">
+    <title>F1: FP3 (Azerbaijan Grand Prix)</title>
+    <desc>Baku</desc>
+  </programme>
+  <programme start="20260925120000 +0000" stop="20260925130000 +0000" channel="f1">
+    <title>F1: Qualifying (Azerbaijan Grand Prix)</title>
+    <desc>Baku</desc>
+  </programme>
+  <programme start="20260926110000 +0000" stop="20260926130000 +0000" channel="f1">
+    <title>F1: Grand Prix (Azerbaijan Grand Prix)</title>
+    <desc>Baku</desc>
+  </programme>
+  <programme start="20261009083000 +0000" stop="20261009093000 +0000" channel="f1">
+    <title>F1: FP1 (Singapore Grand Prix)</title>
+    <desc>Singapore</desc>
+  </programme>
+  <programme start="20261009123000 +0000" stop="20261009131500 +0000" channel="f1">
+    <title>F1: Sprint Qualifying (Singapore Grand Prix)</title>
+    <desc>Singapore</desc>
+  </programme>
+  <programme start="20261010090000 +0000" stop="20261010093000 +0000" channel="f1">
+    <title>F1: Sprint (Singapore Grand Prix)</title>
+    <desc>Singapore</desc>
+  </programme>
+  <programme start="20261010130000 +0000" stop="20261010140000 +0000" channel="f1">
+    <title>F1: Qualifying (Singapore Grand Prix)</title>
+    <desc>Singapore</desc>
+  </programme>
+  <programme start="20261011120000 +0000" stop="20261011140000 +0000" channel="f1">
+    <title>F1: Grand Prix (Singapore Grand Prix)</title>
+    <desc>Singapore</desc>
+  </programme>
+  <programme start="20261023173000 +0000" stop="20261023183000 +0000" channel="f1">
+    <title>F1: FP1 (United States Grand Prix)</title>
+    <desc>Austin</desc>
+  </programme>
+  <programme start="20261023210000 +0000" stop="20261023220000 +0000" channel="f1">
+    <title>F1: FP2 (United States Grand Prix)</title>
+    <desc>Austin</desc>
+  </programme>
+  <programme start="20261024173000 +0000" stop="20261024183000 +0000" channel="f1">
+    <title>F1: FP3 (United States Grand Prix)</title>
+    <desc>Austin</desc>
+  </programme>
+  <programme start="20261024210000 +0000" stop="20261024220000 +0000" channel="f1">
+    <title>F1: Qualifying (United States Grand Prix)</title>
+    <desc>Austin</desc>
+  </programme>
+  <programme start="20261025200000 +0000" stop="20261025220000 +0000" channel="f1">
+    <title>F1: Grand Prix (United States Grand Prix)</title>
+    <desc>Austin</desc>
+  </programme>
+  <programme start="20261030183000 +0000" stop="20261030193000 +0000" channel="f1">
+    <title>F1: FP1 (Mexico City Grand Prix)</title>
+    <desc>Mexico City</desc>
+  </programme>
+  <programme start="20261030220000 +0000" stop="20261030230000 +0000" channel="f1">
+    <title>F1: FP2 (Mexico City Grand Prix)</title>
+    <desc>Mexico City</desc>
+  </programme>
+  <programme start="20261031173000 +0000" stop="20261031183000 +0000" channel="f1">
+    <title>F1: FP3 (Mexico City Grand Prix)</title>
+    <desc>Mexico City</desc>
+  </programme>
+  <programme start="20261031210000 +0000" stop="20261031220000 +0000" channel="f1">
+    <title>F1: Qualifying (Mexico City Grand Prix)</title>
+    <desc>Mexico City</desc>
+  </programme>
+  <programme start="20261101200000 +0000" stop="20261101220000 +0000" channel="f1">
+    <title>F1: Grand Prix (Mexico City Grand Prix)</title>
+    <desc>Mexico City</desc>
+  </programme>
+  <programme start="20261106153000 +0000" stop="20261106163000 +0000" channel="f1">
+    <title>F1: FP1 (Brazilian Grand Prix)</title>
+    <desc>Sao Paulo</desc>
+  </programme>
+  <programme start="20261106190000 +0000" stop="20261106200000 +0000" channel="f1">
+    <title>F1: FP2 (Brazilian Grand Prix)</title>
+    <desc>Sao Paulo</desc>
+  </programme>
+  <programme start="20261107143000 +0000" stop="20261107153000 +0000" channel="f1">
+    <title>F1: FP3 (Brazilian Grand Prix)</title>
+    <desc>Sao Paulo</desc>
+  </programme>
+  <programme start="20261107180000 +0000" stop="20261107190000 +0000" channel="f1">
+    <title>F1: Qualifying (Brazilian Grand Prix)</title>
+    <desc>Sao Paulo</desc>
+  </programme>
+  <programme start="20261108170000 +0000" stop="20261108190000 +0000" channel="f1">
+    <title>F1: Grand Prix (Brazilian Grand Prix)</title>
+    <desc>Sao Paulo</desc>
+  </programme>
+  <programme start="20261120003000 +0000" stop="20261120013000 +0000" channel="f1">
+    <title>F1: FP1 (Las Vegas Grand Prix)</title>
+    <desc>Las Vegas</desc>
+  </programme>
+  <programme start="20261120040000 +0000" stop="20261120050000 +0000" channel="f1">
+    <title>F1: FP2 (Las Vegas Grand Prix)</title>
+    <desc>Las Vegas</desc>
+  </programme>
+  <programme start="20261121003000 +0000" stop="20261121013000 +0000" channel="f1">
+    <title>F1: FP3 (Las Vegas Grand Prix)</title>
+    <desc>Las Vegas</desc>
+  </programme>
+  <programme start="20261121040000 +0000" stop="20261121050000 +0000" channel="f1">
+    <title>F1: Qualifying (Las Vegas Grand Prix)</title>
+    <desc>Las Vegas</desc>
+  </programme>
+  <programme start="20261122040000 +0000" stop="20261122060000 +0000" channel="f1">
+    <title>F1: Grand Prix (Las Vegas Grand Prix)</title>
+    <desc>Las Vegas</desc>
+  </programme>
+  <programme start="20261127133000 +0000" stop="20261127143000 +0000" channel="f1">
+    <title>F1: FP1 (Qatar Grand Prix)</title>
+    <desc>Doha</desc>
+  </programme>
+  <programme start="20261127170000 +0000" stop="20261127180000 +0000" channel="f1">
+    <title>F1: FP2 (Qatar Grand Prix)</title>
+    <desc>Doha</desc>
+  </programme>
+  <programme start="20261128143000 +0000" stop="20261128153000 +0000" channel="f1">
+    <title>F1: FP3 (Qatar Grand Prix)</title>
+    <desc>Doha</desc>
+  </programme>
+  <programme start="20261128180000 +0000" stop="20261128190000 +0000" channel="f1">
+    <title>F1: Qualifying (Qatar Grand Prix)</title>
+    <desc>Doha</desc>
+  </programme>
+  <programme start="20261129160000 +0000" stop="20261129180000 +0000" channel="f1">
+    <title>F1: Grand Prix (Qatar Grand Prix)</title>
+    <desc>Doha</desc>
+  </programme>
+  <programme start="20261204093000 +0000" stop="20261204103000 +0000" channel="f1">
+    <title>F1: FP1 (Abu Dhabi Grand Prix)</title>
+    <desc>Yas Marina</desc>
+  </programme>
+  <programme start="20261204130000 +0000" stop="20261204140000 +0000" channel="f1">
+    <title>F1: FP2 (Abu Dhabi Grand Prix)</title>
+    <desc>Yas Marina</desc>
+  </programme>
+  <programme start="20261205103000 +0000" stop="20261205113000 +0000" channel="f1">
+    <title>F1: FP3 (Abu Dhabi Grand Prix)</title>
+    <desc>Yas Marina</desc>
+  </programme>
+  <programme start="20261205140000 +0000" stop="20261205150000 +0000" channel="f1">
+    <title>F1: Qualifying (Abu Dhabi Grand Prix)</title>
+    <desc>Yas Marina</desc>
+  </programme>
+  <programme start="20261206130000 +0000" stop="20261206150000 +0000" channel="f1">
+    <title>F1: Grand Prix (Abu Dhabi Grand Prix)</title>
+    <desc>Yas Marina</desc>
+  </programme>
+</tv>
